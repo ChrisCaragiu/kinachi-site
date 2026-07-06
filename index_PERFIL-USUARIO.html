@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Perfil do Usuário</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #f4f4f4;
+            margin: 0;
+        }
+
+        header {
+            background: #007bff;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        .container {
+            width: 300px;
+            margin: 40px auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        p {
+            margin: 10px 0;
+        }
+
+        .btn {
+            display: block;
+            margin-top: 15px;
+            padding: 10px;
+            text-align: center;
+            background: red;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .btn:hover {
+            background: darkred;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Meu Perfil</h1>
+</header>
+
+<div class="container">
+
+    <p><strong>Nome:</strong> <?php echo $usuario["nome"]; ?></p>
+
+    <p><strong>Email:</strong> <?php echo $usuario["email"]; ?></p>
+
+    <p><strong>Conta criada em:</strong> <?php echo $usuario["data_cadastro"]; ?></p>
+
+    <a class="btn" href="logout.php">Sair</a>
+
+</div>
+
+</body>
+</html>

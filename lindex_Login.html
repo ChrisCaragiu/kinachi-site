@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <!-- Vinculando o arquivo de estilos -->
+    <link rel="stylesheet" href="stylelogin.css">
+</head>
+<body>
+
+    <div class="login-card">
+        <h2>Login</h2>
+        
+        <?php echo $mensagem; ?>
+
+        <form method="POST" action="login.php">
+            
+            <div class="input-group">
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="input-group">
+                <label for="senha">Password</label>
+                <input type="password" id="senha" name="senha" required>
+            </div>
+
+            <button type="submit">Login</button>
+            
+            <p class="signup-text">Não tem uma conta? <a href="index.html">Cadastre-se aqui</a></p>
+        </form>
+    </div>
+
+</body>
+</html>

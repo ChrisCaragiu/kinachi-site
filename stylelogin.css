@@ -1,0 +1,92 @@
+/* Configuração geral do fundo da página */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f3c1bd; /* Cor de fundo rosada idêntica à imagem */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* O cartão central com o gradiente */
+.login-card {
+    background: linear-gradient(135deg, #0d8a8a 0%, #463b7e 100%);
+    padding: 40px 50px;
+    border-radius: 40px; /* Bordas bem arredondadas como na foto */
+    width: 380px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    color: white;
+}
+
+/* Título "Login" */
+.login-card h2 {
+    text-align: center;
+    font-size: 42px;
+    margin-bottom: 30px;
+    font-weight: 400;
+    letter-spacing: 1px;
+}
+
+/* Agrupamento dos campos de texto */
+.input-group {
+    margin-bottom: 25px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Texto indicativo acima dos inputs (E-mail / Password) */
+.input-group label {
+    font-size: 14px;
+    margin-bottom: 8px;
+    color: #b3d4d4;
+    padding-left: 10px;
+}
+
+/* Caixas de texto cinzas arredondadas */
+.input-group input {
+    background-color: #d1d5db;
+    border: none;
+    padding: 15px 20px;
+    border-radius: 50px; /* Formato de pílula */
+    font-size: 16px;
+    color: #333;
+    outline: none;
+}
+
+/* Botão Azul de Login */
+.login-card button {
+    width: 100%;
+    background-color: #3ca2e0; /* Azul da imagem */
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 50px; /* Formato de pílula */
+    font-size: 22px;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: background 0.3s ease;
+}
+
+.login-card button:hover {
+    background-color: #2b8ec9;
+}
+
+/* Texto de cadastro na parte inferior */
+.signup-text {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 13px;
+    color: #d1d5db;
+}
+
+.signup-text a {
+    color: #3ca2e0;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.signup-text a:hover {
+    text-decoration: underline;
+}

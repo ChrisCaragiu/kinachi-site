@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Usuário</title>
+    <!-- Vinculando o mesmo arquivo de estilos que você usou no login -->
+    <link rel="stylesheet" href="stylelogin.css">
+</head>
+<body>
+
+    <div class="login-card">
+        <h2>Cadastro</h2>
+
+        <form method="POST" action="cadastrar_usuario.php">
+            
+            <!-- Campo Nome -->
+            <div class="input-group">
+                <label for="nome">Nome</label>
+                <input type="text" id="nome" name="nome" required>
+            </div>
+
+            <!-- Campo E-mail -->
+            <div class="input-group">
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <!-- Campo Senha -->
+            <div class="input-group">
+                <label for="senha">Senha</label>
+                <input type="password" id="senha" name="senha" required>
+            </div>
+
+            <!-- Campo Confirmar Senha -->
+            <div class="input-group">
+                <label for="confirmarSenha">Confirmar Senha</label>
+                <input type="password" id="confirmarSenha" name="confirmarSenha" required>
+            </div>
+
+            <!-- Botão de Envio (estilo pílula azul) -->
+            <button type="submit">Cadastrar</button>
+            
+            <!-- Link de retorno para a tela de login -->
+            <p class="signup-text">Já tem uma conta? <a href="lindex_login.html">Faça login aqui</a></p>
+        </form>
+    </div>
+
+</body>
+</html>

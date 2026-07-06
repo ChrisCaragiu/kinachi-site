@@ -1,0 +1,55 @@
+<form action="php/salvar_receita.php"
+      method="POST"
+      enctype="multipart/form-data">
+
+        <input
+    type="text"
+    name="nome"
+    class="form-control">   
+
+    <select
+    name="categoria"
+    class="form-select">
+
+    <select
+    name="regiao"
+    class="form-select">
+
+    <input
+    type="number"
+    name="tempo"
+    class="form-control">
+
+    <input
+    type="text"
+    name="rendimento"
+    class="form-control">
+
+    <input
+    type="text"
+    name="ingredientes[]"
+    class="form-control">
+
+    <textarea
+    name="preparo"
+    class="form-control"></textarea>
+
+    <input
+    type="file"
+    name="imagem"
+    id="imagem">
+
+</form>
+
+<script>
+
+        div.innerHTML = `
+    <input type="text" name="ingredientes[]" class="form-control" placeholder="Ingrediente">
+
+    <button type="button" class="btn btn-outline-danger removerIngrediente">
+
+    <i class="fa-solid fa-trash"></i>
+
+    </button>
+    `;
+</script>
