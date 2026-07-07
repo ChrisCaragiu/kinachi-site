@@ -158,7 +158,7 @@ $jaFavoritou = $stmtCheck->get_result()->num_rows > 0;
                 </section>
 
                 <div class="recipe-actions">
-                    <a href="favoritos.php" class="btn-back">← Voltar para as Receitas</a>
+                    <a href="homegeral.php" class="btn-back">← Voltar para as Receitas</a>
                 </div>
             </div>
         </div>
